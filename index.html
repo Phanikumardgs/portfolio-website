@@ -1,150 +1,180 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
   <title>DGS Phani Kumar | Portfolio</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="css/style.css">
-
-  <!-- Font Awesome -->
-  <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
 
-<!-- ===== HEADER ===== -->
 <header>
-  <nav>
-    <h2 class="logo">DGS PHANI KUMAR</h2>
-    <ul>
-      <li><a href="#home">Home</a></li>
+  <nav class="navbar">
+    <div class="logo">DGS Phani Kumar</div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
-      <li><a href="#certifications">Certifications</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <i class="fas fa-bars"></i>
+    </div>
   </nav>
 </header>
 
-<!-- ===== HERO ===== -->
-<section id="home" class="hero">
-  <div class="hero-text">
-    <h1>Hi, I'm <span>DGS Phani Kumar</span></h1>
-    <h3>Computer Science Engineering Student</h3>
-    <p>
-      Motivated CSE fresher with strong knowledge of programming,
-      data structures, and software fundamentals.
-    </p>
+<!-- HOME -->
+<section id="home" class="home-hero">
+  <div class="hero-glass">
 
-    <div class="socials">
-      <a href="https://github.com/Phanikumardgs" target="_blank"><i class="fab fa-github"></i></a>
-      <a href="https://www.linkedin.com/in/phanikumardgs1718" target="_blank"><i class="fab fa-linkedin"></i></a>
-      <a href="mailto:phanikumardgs@gmail.com"><i class="fas fa-envelope"></i></a>
+    <div class="hero-text">
+      <span class="hero-badge"> Hello, I’m</span>
+
+      <h1>
+        DGS <span>Phani Kumar</span>
+      </h1>
+
+      <h2 class="typing">
+        <span id="typing-text"></span>
+      </h2>
+
+      <p class="hero-desc">
+        Computer Science Engineering student focused on
+        <strong>Frontend Development</strong> and
+        <strong>Modern UI Design</strong>.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="assets/resume/Phani-Resume.pdf" download class="btn primary">
+          <i class="fas fa-download"></i> Resume
+        </a>
+        <a href="#projects" class="btn secondary">
+          <i class="fas fa-layer-group"></i> Projects
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://github.com/Phanikumardgs" target="_blank">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/phanikumardgs1718" target="_blank">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="mailto:phanikumardgs@gmail.com">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
     </div>
-  </div>
 
-  <div class="hero-image">
-    <!-- ADD YOUR PHOTO LATER -->
-    <img src="assets/images/phani.jpeg" alt="DGS Phani Kumar">
+    <div class="hero-image">
+      <img src="assets/images/phani.jpeg" alt="DGS Phani Kumar">
+      <span class="image-glow"></span>
+    </div>
 
   </div>
 </section>
 
-<!-- ===== SKILLS ===== -->
+
+<!-- SKILLS -->
 <section id="skills" class="section">
-  <h2>Technical Skills</h2>
+  <h2>Skills</h2>
 
-  <div class="skills-container">
-    <div class="skill-box">Python</div>
-    <div class="skill-box">Java</div>
-    <div class="skill-box">SQL</div>
-    <div class="skill-box">HTML</div>
-    <div class="skill-box">CSS</div>
-    <div class="skill-box">JavaScript</div>
-    <div class="skill-box">Node.js</div>
-    <div class="skill-box">Express.js</div>
-    <div class="skill-box">MySQL</div>
-    <div class="skill-box">GitHub</div>
+  <div class="glass-card skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>React</span>
+    <span>Python</span>
+    <span>SQL</span>
   </div>
 </section>
 
-<!-- ===== EDUCATION ===== -->
-<section id="education" class="section dark">
+<!-- EDUCATION -->
+<section id="education" class="section">
   <h2>Education</h2>
 
-  <div class="edu-card">
-    <h3>B.Tech - Computer Science & Engineering</h3>
-    <p>Seshadri Rao Gudlavalleru Engineering College</p>
-    <span>2023 – 2027 | CGPA: 8.01</span>
+  <div class="glass-card edu-item">
+    <h3>B.Tech – Computer Science Engineering</h3>
+    <p>Pragati Engineering College</p>
   </div>
 
-  <div class="edu-card">
+  <div class="glass-card edu-item">
     <h3>Intermediate</h3>
-    <p>Star Junior College, Machilipatnam</p>
-    <span>2021 – 2023 | 85%</span>
+    <p>Star Junior College</p>
   </div>
 
-  <div class="edu-card">
+  <div class="glass-card edu-item">
     <h3>SSC</h3>
     <p>St. John’s E.M High School</p>
-    <span>2021 | 99.9%</span>
   </div>
 </section>
 
-<!-- ===== PROJECTS ===== -->
-<!-- ===== PROJECTS ===== -->
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <h2>Experience</h2>
+
+  <div class="glass-card edu-item">
+    <h3>Frontend Intern – SmartSorting</h3>
+    <p>Worked on UI development and responsive design.</p>
+  </div>
+</section>
+
+<!-- PROJECTS -->
 <section id="projects" class="section">
   <h2>Projects</h2>
 
-  <!-- Project 1 -->
-  <div class="project-card">
-    <h3>Smart Sorting</h3>
-    <p>
-      Deep learning project using transfer learning to classify
-      fruits and vegetables as fresh or rotten using
-      TensorFlow, Keras, and OpenCV.
-    </p>
-  </div>
+  <div class="projects">
+    <div class="glass-card project">
+      <h3>HouseHunt</h3>
+      <p>Real estate platform with modern UI.</p>
+      <a href="https://github.com/" target="_blank">
+        <i class="fab fa-github"></i> GitHub
+      </a>
+    </div>
 
-  <!-- Project 2 -->
-  <div class="project-card">
-    <h3>Personal Portfolio Website</h3>
-    <p>
-      Designed and developed a responsive personal portfolio
-      website using HTML, CSS, and JavaScript to showcase my
-      skills, education, projects, and certifications.
-    </p>
+    <div class="glass-card project">
+      <h3>Portfolio Website</h3>
+      <p>Personal portfolio with animations.</p>
+      <a href="https://github.com/" target="_blank">
+        <i class="fab fa-github"></i> GitHub
+      </a>
+    </div>
   </div>
 </section>
 
-
-<!-- ===== CERTIFICATIONS ===== -->
-<section id="certifications" class="section dark">
-  <h2>Certifications</h2>
-
-  <ul class="cert-list">
-    <li>AIML - SmartBridge Educational Services</li>
-    <li>Python 101 for Data Science - Cognitive Class</li>
-    <li>Introduction to AI & ML - Simplilearn</li>
-    <li>Database Management System - Infosys</li>
-    <li>Python Development Internship - Cognifyz</li>
-  </ul>
-</section>
-
-<!-- ===== CONTACT ===== -->
+<!-- CONTACT -->
 <section id="contact" class="section">
   <h2>Contact Me</h2>
-  <p>Email: phanikumardgs@gmail.com</p>
-  <p>Mobile: 8520880757</p>
+
+  <form class="contact-form glass-card">
+    <div class="input-group">
+      <i class="fas fa-user"></i>
+      <input type="text" id="name" placeholder="Your Name" required>
+    </div>
+
+    <div class="input-group">
+      <i class="fas fa-envelope"></i>
+      <input type="email" id="email" placeholder="Your Email" required>
+    </div>
+
+    <div class="input-group">
+      <i class="fas fa-message"></i>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+    </div>
+
+    <button type="submit">
+      <i class="fas fa-paper-plane"></i> Send Message
+    </button>
+  </form>
 </section>
-
-<footer>
-  <p>© 2025 DGS Phani Kumar. All rights reserved.</p>
-</footer>
-
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
 <script src="js/script.js"></script>
+
 </body>
 </html>
